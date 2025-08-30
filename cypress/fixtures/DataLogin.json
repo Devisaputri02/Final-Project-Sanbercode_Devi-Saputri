@@ -1,0 +1,35 @@
+{
+  "validUser": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "invalidPassword": {
+    "username": "Admin",
+    "password": "admin124"
+  },
+  "invalidUsername": {
+    "username": "Adamin",
+    "password": "admin123"
+  },
+  "invalidUsernamePassword": {
+    "username": "Adamin",
+    "password": "admin124"
+  },
+  "invalidEmpty": {
+    "username": "",
+    "password": ""
+  },
+    "EmptyPasword": {
+    "username": "Admin",
+    "password": ""
+  },
+    "EmptyUsername": {
+    "username": "",
+    "password": "admin123"
+  },
+  "lowercaseUser": {
+    "username": "admin",
+    "password": "admin123"
+  }
+  
+}
